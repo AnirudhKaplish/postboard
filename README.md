@@ -1,5 +1,7 @@
 # Postboard
 
+**Live demo:** https://postboard-two.vercel.app
+
 A small, full-stack community board. People sign up, publish posts, like them and talk in the comments.
 Built with **React 19**, **Express 5**, **Sequelize** and **JWT** auth. It runs with zero setup on SQLite locally and
 switches to Postgres (free on Neon) with a single environment variable. It deploys to Vercel's free tier.
